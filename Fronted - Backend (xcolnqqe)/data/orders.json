@@ -1,0 +1,151 @@
+[
+  {
+    "id": "8ab3ef7e-b41f-4b1c-80bb-b4910d3ec1f5",
+    "productId": "year",
+    "productName": "Год",
+    "contact": "demo",
+    "createdAt": "2026-05-15T10:00:08.997Z",
+    "status": "new"
+  },
+  {
+    "id": "7bcb9cb8-40fc-4eed-a1aa-743355a70891",
+    "productId": "hwid-reset",
+    "productName": "Сброс HWID",
+    "contact": "demo",
+    "createdAt": "2026-05-15T10:00:11.266Z",
+    "status": "new"
+  },
+  {
+    "id": "0be30507-184c-4052-b1c6-893d78ddde3d",
+    "productId": "month",
+    "productName": "Месяц",
+    "price": 199,
+    "totalPrice": 199,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T08:43:41.998Z",
+    "status": "paid"
+  },
+  {
+    "id": "0c252489-c8e0-4fa5-a7e2-23ead6fadf5f",
+    "productId": "month",
+    "productName": "Месяц",
+    "price": 199,
+    "totalPrice": 199,
+    "paymentProvider": "yookassa",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T08:43:48.825Z",
+    "status": "paid"
+  },
+  {
+    "id": "bb93ae8b-5178-4075-b64c-63fd1fae8b5a",
+    "productId": "lifetime",
+    "productName": "Навсегда",
+    "price": 0,
+    "totalPrice": 0,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T08:49:43.311Z",
+    "status": "paid"
+  },
+  {
+    "id": "c5d2395d-7162-42f1-9f49-cab162bfab62",
+    "productId": "hwid-reset",
+    "productName": "Сброс HWID",
+    "price": 0,
+    "totalPrice": 0,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T09:01:34.965Z",
+    "status": "completed"
+  },
+  {
+    "id": "7d563a3b-ea56-4ef6-b27d-5dc2eb36cdb6",
+    "productId": "hwid-reset",
+    "productName": "Сброс HWID",
+    "price": 0,
+    "totalPrice": 0,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T09:01:39.441Z",
+    "status": "completed"
+  },
+  {
+    "id": "f080b26f-78bf-4a12-b9f4-54396127a98e",
+    "productId": "lifetime",
+    "productName": "Навсегда",
+    "price": 0,
+    "totalPrice": 0,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T10:13:06.457Z",
+    "status": "paid"
+  },
+  {
+    "id": "45c800c2-df08-4bd7-939e-1e41ad0876bd",
+    "productId": "lifetime",
+    "productName": "Навсегда",
+    "price": 0,
+    "totalPrice": 0,
+    "paymentProvider": "funpay",
+    "receiptEmail": "buryj2470@gmail.com",
+    "promoCode": "",
+    "promo": {
+      "code": "",
+      "title": "",
+      "discountPercent": 0,
+      "applied": false
+    },
+    "contact": "BuriiXD",
+    "createdAt": "2026-08-16T10:13:07.801Z",
+    "status": "paid"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "key": "CORE-MONTH-E295E7BACF",
+    "productId": "lifetime",
+    "title": "Prizmarin Client",
+    "durationDays": null,
+    "maxActivations": 1,
+    "activations": [],
+    "usedBy": null,
+    "usedAt": null,
+    "createdBy": "demo",
+    "createdAt": "2026-05-15T09:39:14.529Z",
+    "updatedBy": "BuriiXD",
+    "updatedAt": "2026-08-16T10:52:41.657Z"
+  },
+  {
+    "key": "CORE-LIFETIME-937B807796",
+    "productId": "lifetime",
+    "title": "Prizmarin Client",
+    "durationDays": null,
+    "maxActivations": 1,
+    "activations": [
+      {
+        "username": "BuriiXD",
+        "activatedAt": "2026-08-16T08:39:13.245Z"
+      }
+    ],
+    "usedBy": "BuriiXD",
+    "usedAt": "2026-08-16T08:39:13.245Z",
+    "createdBy": "demo",
+    "createdAt": "2026-08-16T08:37:47.522Z",
+    "updatedAt": "2026-08-16T10:52:34.582Z",
+    "updatedBy": "BuriiXD"
+  }
+]
